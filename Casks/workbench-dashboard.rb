@@ -2,8 +2,8 @@
 # This file is the source: the release workflow fills in version and sha256 for each release and
 # commits the result to the tap as Casks/workbench-dashboard.rb (see docs/releasing.md).
 cask "workbench-dashboard" do
-  version "0.2.3"
-  sha256 "cf1215ebaff87085afa490a3fe4f1eca5316ba4cb1c7a03bb44f62c1a9956ef0"
+  version "0.3.0"
+  sha256 "9c03b80c59c6be62449fc38b8b6d4e9cb71870314a300be0162dd11104f19561"
 
   url "https://github.com/user7217/workbench/releases/download/v#{version}/Workbench_#{version}_aarch64.dmg"
   name "Workbench"
